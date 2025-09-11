@@ -6,9 +6,9 @@ function Navbar() {
   return (
     <nav className="menu">
       <div className="logo">
-        <Link to="/">
-          <img src={Logo} alt="Eduteka" title="Eduteka" />
-        </Link>
+        <h1>
+          <strong style={{ color: "grey" }}>Vinicius</strong>Mafra
+        </h1>
       </div>
 
       <ul>
